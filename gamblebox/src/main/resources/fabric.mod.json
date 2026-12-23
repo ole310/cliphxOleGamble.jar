@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "gamblebox",
+  "version": "1.0.0",
+  "name": "GambleBox",
+  "description": "Zeigt Gambles an, /win zahlt das Doppelte, /lose behaelt den Einsatz. Menue: O",
+  "environment": "client",
+  "entrypoints": { "client": ["de.gamblebox.GambleBoxClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
